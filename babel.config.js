@@ -4,7 +4,13 @@ module.exports = {
   presets: [
     ['taro', {
       framework: 'react',
-      ts: true
+      ts: true,
+      targets: {
+        browsers: ['last 3 versions', 'Android >= 4.1', 'ios >= 8']
+      }
     }]
+  ],
+  plugins: [
+    '@babel/plugin-transform-runtime'
   ]
 }
