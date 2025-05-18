@@ -64,6 +64,7 @@ const config = {
       },
 
     },
+    esnextModules: ['taro-ui'],
     output: {
       environment: {
         asyncFunction: true,
